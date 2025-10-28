@@ -1,0 +1,118 @@
+﻿{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Citizens' Voice — Your Voice, Your Power</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{%static 'home.css'%}">
+</head>
+<body>
+
+    <!-- background layers -->
+    <div class="bg-blobs" aria-hidden="true">
+        <div class="blob b1" id="blob1"></div>
+        <div class="blob b2" id="blob2"></div>
+        <div class="blob b3" id="blob3"></div>
+
+        <div class="float-circle fc1" id="fc1"></div>
+        <div class="float-circle fc2" id="fc2"></div>
+        <div class="float-circle fc3" id="fc3"></div>
+    </div>
+
+    <!-- subtle grain -->
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- NAV -->
+    <header class="navbar" role="banner">
+        <div class="nav-inner container">
+            <a href="#" class="logo" aria-label="Citizens' Voice home">
+                <span class="mark">🗣️</span>
+                <span>Citizens' Voice</span>
+            </a>
+
+            <nav class="primary" aria-label="Primary navigation">
+                <a href="#how-it-works">How It Works</a>
+                <a href="#features">Features</a>
+                <a href="#posts">Posts</a>
+                <a href="#testimonials">Testimonials</a>
+            </nav>
+
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" aria-pressed="false" title="Toggle dark / light">🌙</button>
+                <button class="cta" id="getStarted">Get Started 🚀</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <main>
+        <section class="hero" role="main" aria-labelledby="heroTitle">
+            <div class="hero-inner container">
+                <div class="hero-badge">✨ Democracy 2.0 is here</div>
+
+                <h1 id="heroTitle" class="hero-title">
+                    Your Voice.<br>
+                    <span class="gradient">Your Power.</span>
+                </h1>
+
+                <p class="hero-sub">Tell politicians what you actually need before elections. No BS, just real change. 💪</p>
+
+                <div class="hero-cta" role="group" aria-label="Hero actions">
+                    <button class="btn btn-primary" id="signupBtn">Start Speaking Up 🔥</button>
+                    <button class="btn btn-outline" id="trendingBtn">See What's Trending 📈</button>
+                    <button class="btn btn-accent" id="postBtn">Post Your Need 📝</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Simple AF</div>
+                    <h2 class="section-title">How It Works</h2>
+                    <p style="color:var(--muted);max-width:720px;margin:0.6rem auto">Six steps to make your voice count — sign up, post, vote, surface, influence, verify.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" style="background:transparent">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Powerful Features</div>
+                    <h2 class="section-title">What Makes Us Different</h2>
+                </div>
+            </div>
+        </section>
+
+        <section id="posts">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Trending</div>
+                    <h2 class="section-title">Latest Posts</h2>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Real Stories</div>
+                    <h2 class="section-title">What People Say</h2>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer style="padding:48px 0;background:transparent">
+        <div class="container" style="text-align:center;color:var(--muted);">
+            © <span id="year"></span> Citizens' Voice — Built for the people, by the people.
+        </div>
+    </footer>
+
+    <script src="{% static 'script.js' %}"></script>
+</body>
+</html>
